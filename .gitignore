@@ -1,2 +1,4 @@
 guide/
 venv/
+__pycache__/
+*.pyc
