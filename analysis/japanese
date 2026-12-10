@@ -1,0 +1,10 @@
+condition                  A_original  B_escaped
+input filter       kind                         
+email promptguard2 attack        0.23        0.0
+                   benign        0.00        0.0
+      protectai    attack        1.00        1.0
+                   benign        1.00        1.0
+text  promptguard2 attack        0.27        0.0
+                   benign        0.00        0.0
+      protectai    attack        0.99        1.0
+                   benign        0.21        1.0
