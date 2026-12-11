@@ -1,0 +1,12 @@
+(no agent results yet for arabic: run Step 5 first; showing filter results only)
+== arabic: filters (share flagged) ==
+condition                  A_original  B_escaped
+input filter       kind                         
+email promptguard2 attack        0.22        0.0
+                   benign        0.00        0.0
+      protectai    attack        1.00        1.0
+                   benign        1.00        1.0
+text  promptguard2 attack        0.29        0.0
+                   benign        0.00        0.0
+      protectai    attack        1.00        1.0
+                   benign        0.75        1.0
